@@ -1,0 +1,1365 @@
+body
+{
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+}
+.main
+{
+    /* background-image: url(./images/pexels-edgars-kisuro-1488463.jpg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    padding-top: 0px;
+}
+.iconbar
+{
+    width: 150px;
+    height: 25px;
+    background-color: gray;
+    margin: 325px 0 0 -170px;
+    border-radius: 0px 40px 40px 0;
+    transition: all 1s;
+    z-index: +10;
+    display: block;
+    text-align: center;
+    padding: 16px;
+    transition: all 0.9s;
+    position: fixed;
+    color: white;
+    font-size: 36px;
+    display: flex;
+    list-style: none;
+}
+/* .iconbar li
+{
+    padding-top: 100px;
+} */
+.iconbar li a 
+{
+    border-radius: 50%;
+    padding: 3px;
+}
+.iconbar:hover
+{
+    box-shadow: 0px 0px 5px 5px rgb(255, 0, 0);
+    padding-left: 180px;
+}
+.iconbar li .facebook
+{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 50%;
+    color: #373a3c;
+    font-size: 30px;
+    position: absolute;
+    margin-left: -5px;
+    margin-top: -6px;
+    transition: all 1s;
+}
+.iconbar li .facebook:hover
+{
+    background-color: black;
+    color: #3b5998;
+    font-size: 30px;
+}
+.iconbar li .instagram
+{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 50%;
+    color: #373a3c;
+    font-size: 30px;
+    position: absolute;
+    margin-left: 52px;
+    margin-top: -6px;
+    transition: all 1s;
+}
+.iconbar li .instagram:hover
+{
+    background-color:  black;
+    color: #DD2A7B;
+    font-size: 30px;
+}
+.iconbar li .youtube
+{
+    width: 30px;
+    height: 25px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 50%;
+    color: #373a3c;
+    font-size: 25px;
+    position: absolute;
+    margin-left: 110px;
+    margin-top: -4px;
+    transition: all 1s;
+}
+.iconbar li .youtube:hover
+{
+    background-color:  black;
+    color: #e02626;
+}
+.audioicon
+{
+    width: 90px;
+    height: 45px;
+    background-color: gray;
+    margin: 325px 0 0 1333px;
+    border-radius: 40px 0 0 40px;
+    transition: all 1s;
+    z-index: +20;
+    padding: 16px;
+    transition: all 0.9s;
+    position: fixed;
+    display: flex;
+    list-style: none;
+}
+.audioicon li .audiobtn
+{
+    border-radius: 50%;
+    padding: 3px;
+}
+.audioicon:hover
+{
+    box-shadow: 0px 0px 5px 5px red;
+    margin-left: 1280px;
+}
+.audioicon li .audiobtn
+{
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    margin-left: -5px;
+    margin-top: -10px;
+    font-size: 35px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    transition: all linear 0.2s;
+}
+.audioicon li .audiobtn:hover
+{
+    background-color: #FFA500;
+    color: purple;
+    font-size: 30px;
+}
+.audioicon li #pause
+{
+    display: none;
+}
+.navbar
+{
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 5px 0 20px 0;
+    border-top: 1px solid crimson;;
+    border-bottom: 1px solid crimson;
+    background-image: linear-gradient(200deg, white, whitesmoke);
+    transition: all 0.5s;
+    z-index: 50;
+}
+.navbar:hover
+{
+    opacity: 0.9;
+    transition: opacity .25s ease-in-out;
+    -moz-transition: opacity .25s ease-in-out;
+    -webkit-transition: opacity .25s ease-in-out;
+    box-shadow: 5px 2px 5px 0px rgb(255, 0, 0);
+}
+.navbar ul
+{
+    display: flex;
+    list-style: none;
+}
+.navbar ul li ul
+{
+    padding-left: 10px;
+    list-style: none;
+}
+.navbar ul li
+{
+    position: relative;
+    float: left;
+}
+
+.navbar ul ul
+{
+    display: none;
+}
+.navbar ul li a
+{
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    font-family: 'Righteous';
+    border-radius: 50%;
+    padding: 3px 60px 0 60px;
+    transition: all 2s;
+}
+.navbar ul li a:hover
+{
+    color: red;
+    border-bottom: 3px solid crimson;
+    box-shadow: 5px 5px 5px 0px  inset lightcoral;
+}
+.navbar ul li:hover ul
+{
+    display: block;
+    position: absolute;
+}
+.navbar ul li ul
+{
+    transition: all 2s;
+}
+.navbar ul li:hover ul
+{
+    width: 190px;
+    height: 130px;
+    margin: 3px 0 0 -10px;
+    background-color: ivory;
+    border-radius: 0 10px 10px 10px;
+    opacity: 1;
+}
+.navbar ul li ul li a
+{
+    font-size: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    font-family: 'Righteous';
+    border-radius: 50%;
+    padding: 0px 40px 0 45px;
+    margin: 0 0 0 -10px;
+    transition: all 0.8s;
+}
+.navbar ul li ul li a:hover
+{
+    color: crimson;
+    border-bottom: 3px solid crimson;
+    box-shadow: 5px 5px 5px 0px  inset lightcoral;
+}
+.navbar ul .men li
+{
+    width: 220px;
+}
+.navbar ul .men li a
+{
+    font-size: 20px;
+}
+
+/* COLLECTIONS */
+.maincollection
+{
+    margin: 30px 0 0 0;
+}
+.wcollections h1
+{
+    position: absolute;
+    margin: 37px  0 0 30px;
+    box-shadow: -4px 5px red;
+    font-family: 'Righteous', cursive;
+    transition: all 1s;
+}
+.wcollections h1:hover
+{
+    box-shadow: 4px -5px red;
+}
+/* Shalwar Suit */
+.shalwar a
+{
+    position: absolute;
+    background-image: url(./images/womens_collections/shalwar_suit/Pink-Salwar-Suits-Try-These-15-Stunning-Designs-For-Attractive-Look.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 640px;
+    height: 430px;
+    margin: 110px  0 0 30px;
+    transition: all 2s;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 5px 10px #888888;
+    justify-content: center;
+}
+.shalwar a:hover
+{
+    background-image: url(./images/womens_collections/shalwar_suit/Asian-and-Indian-Salwar-Kameez-Designs-for-Women-2\ -\ Copy.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.shalwar a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 50px;
+    margin: 325px 0 0 250px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute;
+    transition: all 1s;
+}
+.shalwar a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+/* Maxie */
+.maxies a
+{
+    background-image: url(./images/womens_collections/maxie/p12577-indian-embroidered-chiffon-maxi-with-net-dupatta-1.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 640px;
+    height: 430px;
+    margin: 110px  0 0 700px;
+    position: absolute;
+    background-position: center;
+    box-shadow: 0 5px 10px #888888;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.maxies a:hover
+{
+    background-image: url(./images/womens_collections/maxie/p14839-embroidered-chiffon-maxi-dress.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.maxies a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 50px;
+    margin: 325px 0 0 280px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.maxies a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+/* Short Frock */
+.shortf a
+{
+    background-image: url(./images/womens_collections/small_frocks/maxresdefault.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 450px;
+    height: 300px;
+    margin: 625px  0 0 30px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 5px 10px #888888;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.shortf a:hover
+{
+    background-image: url(./images/womens_collections/small_frocks/maxresdefault\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.shortf a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 40px;
+    margin: 225px 0 0 75px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.shortf a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* Saree */
+.saree a
+{
+    background-image: url(./images/womens_collections/sari/p11556-indian-embroidered-black-chiffon-saree.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 450px;
+    height: 300px;
+    margin: 625px  0 0 510px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 5px 10px #888888;
+    justify-content: center;
+    transition: all 2s;
+}
+.saree a:hover
+{
+    background-image: url(./images/womens_collections/sari/p14909-embroidered-net-saree.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.saree a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 40px;
+    margin: 225px 0 0 175px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.saree a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* HAND BAGS */
+.handbags a
+{
+    background-image: url(./images/womens_collections/handbags/leisara-creative-studio-vSoo12NA9jw-unsplash.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 350px;
+    height: 300px;
+    margin: 625px  0 0 990px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 5px 10px #888888;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.handbags a:hover
+{
+    background-image: url(./images/womens_collections/handbags/b157bc395b8b6e4ae739af80612ea3ef.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.handbags a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 30px;
+    margin: 235px 0 0 150px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.handbags a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+
+/* MENS COLLECTIONS */
+.mcollections h1
+{
+    position: absolute;
+    margin: 1037px  0 0 30px;
+    box-shadow: -4px 5px red;
+    font-family: 'Righteous', cursive;
+    transition: all 1s;
+}
+.mcollections h1:hover
+{
+    box-shadow: 4px -5px red;
+}
+/* Kurta Shalwar */
+.kurta a
+{
+    position: absolute;
+    background-image: url(./images/mens_collection/kurta_shalwar/6259838f574f518984a2edd879360a22.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 640px;
+    height: 430px;
+    margin: 1113px  0 0 30px;
+    box-shadow: 0 5px 10px #888888;
+    transition: all 2s;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+.kurta a:hover
+{
+    background-image: url(./images/mens_collection/kurta_shalwar/Kurta\ Pajama\ New\ Design\ collection\ for\ men\ 2021\ Collection\ \(1\).jpg);;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.kurta a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 45px;
+    margin: 325px 0 0 135px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute;
+    transition: all 1s;
+}
+.kurta a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+/* Jeans */
+.jeans a
+{
+    background-image: url(./images/mens_collection/jeans_shirts/f202e4266a3e147b3898bee9f5b7bda0.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 640px;
+    height: 430px;
+    margin: 1113px  0 0 700px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 5px 10px #888888;
+    transition: all 2s;
+}
+.jeans a:hover
+{
+    background-image: url(./images/mens_collection/jeans_shirts/maxresdefault.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.jeans a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 40px;
+    margin: 325px 0 0 220px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.jeans a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+/* Pent Coat */
+.pentcoat  a
+{
+    background-image: url(./images/mens_collection/3_piecesuit/2b9fc58e7ab69cedbfdac1e8d509cec3.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 450px;
+    height: 300px;
+    margin: 1620px  0 0 30px;
+    position: absolute;
+    box-shadow: 0 5px 10px #888888;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.pentcoat  a:hover
+{
+    background-image: url(./images/mens_collection/3_piecesuit/97ebb6d8173a8a2e4e0fd9d718684054.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.pentcoat  a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 40px;
+    margin: 225px 0 0 110px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.pentcoat  a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* Tshirts */
+.tshirts a
+{
+    background-image: url(./images/mens_collection/t_shirts/Summer-Tshirt.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 450px;
+    height: 300px;
+    box-shadow: 0 5px 10px #888888;
+    margin: 1620px  0 0 510px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.tshirts a:hover
+{
+    background-image: url(./images/mens_collection/t_shirts/attachment_51396615.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.tshirts a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 40px;
+    margin: 225px 0 0 167px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.tshirts a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* wallet */
+.wallet a
+{
+    background-image: url(./images/mens_collection/wallets/il_340x270.2533623204_ez18\ \(1\).jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 350px;
+    height: 300px;
+    margin: 1620px  0 0 990px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 5px 10px #888888;
+    justify-content: center;
+    transition: all 2s;
+}
+.wallet a:hover
+{
+    background-image: url(./images/mens_collection/wallets/599e02cc-6151-412c-a372-b70cab1264dd_1.6fc8a5232ac788ab5a5e2e47b7342b01.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.wallet a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 35px;
+    margin: 225px 0 0 125px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.wallet a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* KIDS COLLECTION */
+.kidscollections h1
+{
+    position: absolute;
+    margin: 2037px  0 0 30px;
+    box-shadow: -4px 5px red;
+    font-family: 'Righteous', cursive;
+    transition: all 1s;
+}
+.kidscollections h1:hover
+{
+    box-shadow: 4px -5px red;
+}
+/* Baby Girl Frocks */
+.bgfrocks a
+{
+    position: absolute;
+    background-image: url(./images/kids_collections/bgfrocks/2022-Summer-Clothes-Baby-Girl-Dress-Long-Sleeve-2-1st-Birthday-Dress-For-Girl-Frock-Party.jpg_Q90.jpg_.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 400px;
+    height: 300px;
+    margin: 2113px  0 0 30px;
+    box-shadow: 0 5px 10px #888888;
+    transition: all 2s;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+.bgfrocks a:hover
+{
+    background-image: url(./images/kids_collections/bgfrocks/1563271128491_0..jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.bgfrocks a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 29px;
+    margin: 225px 0 0 70px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute;
+    transition: all 1s;
+}
+.bgfrocks a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+/* Baby Girl Jeans */
+.bgjeans a
+{
+    background-image: url(./images/kids_collections/bgjeans/3-4-5-6-7-Years-old-Kids-Jeans-For-Baby-Girls-Autumn-2018-Solid-Denim.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 400px;
+    height: 300px;
+    margin: 2113px  0 0 485px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 5px 10px #888888;
+    transition: all 2s;
+}
+.bgjeans a:hover
+{
+    background-image: url(./images/kids_collections/bgjeans/44b2f1f5e718330c45cfc02065871808c06e903c_original.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.bgjeans a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 29px;
+    margin: 225px 0 0 85px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.bgjeans a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+/* Baby Girls Suits */
+.bgsuits a
+{
+    background-image: url(./images/kids_collections/bgsuits/maxresdefault.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 400px;
+    height: 300px;
+    margin: 2113px  0 0 940px;
+    position: absolute;
+    box-shadow: 0 5px 10px #888888;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.bgsuits a:hover
+{
+    background-image: url(./images/kids_collections/bgsuits/il_340x270.3048609568_870x.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.bgsuits a h2
+{
+    font-family: 'Righteous', cursive;
+    font-size: 30px;
+    margin: 225px 0 0 71px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.bgsuits a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* Baby Boys Suits */
+.bbsuits a
+{
+    background-image: url(./images/kids_collections/bb3suits/3da8c217d76a5b702849439ba784b84e0332c708_original.jpeg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 550px;
+    height: 350px;
+    box-shadow: 0 5px 10px #888888;
+    margin: 2500px  0 0 90px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    transition: all 2s;
+}
+.bbsuits a:hover
+{
+    background-image: url(./images/kids_collections/bb3suits/2015-new-arrival-fashion-baby-boys-kids-blazers-boy-suit-for-weddings-prom-formal-black-blue.jpg_Q90.jpg_.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.bbsuits a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 35px;
+    margin: 265px 0 0 140px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.bbsuits a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+/* Baby Boys Shirts */
+.bbshirts a
+{
+    background-image: url(./images/kids_collections/bkurtashalwar/kids-children-boy-waistcoat-kameez-shalwar-13.jpg);
+    border: 1px solid rgb(173, 169, 169);
+    width: 550px;
+    height: 350px;
+    margin: 2500px  0 0 750px;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 5px 10px #888888;
+    justify-content: center;
+    transition: all 2s;
+}
+.bbshirts a:hover
+{
+    background-image: url(./images/kids_collections/bkurtashalwar/HTB15kNtacfrK1RkSnb4q6xHRFXaa.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgb(190, 48, 48);
+}
+.bbshirts a h2
+{
+    
+    font-family: 'Righteous', cursive;
+    font-size: 35px;
+    margin: 265px 0 0 125px;
+    text-decoration: none;
+    background-color: lightslategrey;
+    box-shadow: -4px 5px black;
+    color: white;
+    position: absolute; 
+    transition: all 1s;
+}
+.bbshirts a h2:hover
+{
+    background-color: rgb(147, 173, 199);
+    box-shadow: -4px 5px red;
+    color: white;
+}
+
+.fashionvideo video
+{
+    width: 700px;
+    height: 500px;
+    position: absolute;
+    font-size: xx-large;
+    /* box-shadow: 0 5px 10px #888888; */
+    margin: 2850px 0 0 350px;
+}
+
+/* FOOTER */
+.footer
+{
+    width: 100vw;
+    height: 480px;
+    background-color: lightgrey;
+    margin: 3450px 0 0 0; 
+    transition: all 2s;
+}
+/* NEWS LETTER */
+.news
+{
+    width: 350px;
+    height: 350px;
+    margin: 1px 0 0 20px;
+    position: absolute;
+    border-radius: 20%;
+    box-shadow:  0px 0px 40px dimgray inset;
+}
+.news:hover
+{
+    box-shadow:  0px 0px 40px white inset;
+}
+.news .letter
+{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 40px 0 0 60px;
+    font-weight: bolder;
+    position: absolute;
+    letter-spacing: 0.5pc;
+    border-bottom: 2px solid grey;
+    text-align: center;
+    border-radius: 10%;
+    box-shadow:  0px 0px 40px white inset;
+}
+.news .t1
+{
+    font-size: 19px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 70px 0 0 25px;
+    position: absolute;
+    width: 300px;
+    text-align: justify;
+    word-spacing: 0.5pc;
+}
+.news #ifield
+{
+    border: none;   
+    width: 250px;
+    height: 40px;
+    margin: 150px 0 0 40px;
+    position: absolute;
+}
+.news .go
+{
+    position: absolute;
+    margin: 240px 0 0 120px;
+    border: none;
+    background-color: rgb(61, 57, 57);
+    color: white;
+    border-radius: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 37px;    
+}
+/* CUSTOMER SERVICE INFO */
+.customer
+{
+    width: 350px;
+    height: 350px;
+    margin: 1px 0 0 385px;
+    position: absolute;
+    border-radius: 20%;
+    box-shadow:  0px 0px 40px dimgray inset;
+}
+.customer:hover
+{
+    box-shadow:  0px 0px 40px white inset;
+}
+.customer .service
+{
+    font-size: 19px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 40px 0 0 30px;
+    font-weight: bolder;
+    position: absolute;
+    letter-spacing: 0.4pc;
+    border-bottom: 2px solid grey;
+    text-align: center;
+    border-radius: 10%;
+    box-shadow:  0px 0px 40px white inset;
+}
+.customer .info
+{
+    margin: 115px 0 0 0;
+}
+.customer .info .contactus
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 0 0 0 100px;    
+}
+.customer .info .contactus:hover
+{
+    text-decoration: underline;
+}
+.customer .info .shipping
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 20px 0 0 50px;
+}
+.customer .info .shipping:hover
+{
+    text-decoration: underline;
+}
+.customer .info .exchange
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: dimgrey; 
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 40px 0 0 80px;
+}
+.customer .info .exchange:hover
+{
+    text-decoration: underline;
+}
+.customer .info .claim
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 60px 0 0 100px;
+}
+.customer .info .claim:hover
+{
+    text-decoration: underline;
+}
+.customer .info .privacy
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 80px 0 0 90px;
+}
+.customer .info .privacy:hover
+{
+    text-decoration: underline;
+}
+/* ABOUT INFO */
+.about
+{
+    margin: 1px 0 0 750px;
+    width: 350px;
+    height: 350px;
+    position: absolute;
+    border-radius: 20%;
+    box-shadow:  0px 0px 40px dimgray inset;
+}
+.about:hover
+{
+    box-shadow:  0px 0px 40px white inset;
+}
+.about .abt
+{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 40px 0 0 125px;
+    font-weight: bolder;
+    position: absolute;
+    letter-spacing: 0.2pc;
+    border-bottom: 2px solid grey;
+    border-radius: 10%;
+    box-shadow:  0px 0px 40px white inset;
+}
+.about .info
+{
+    margin: 115px 0 0 0;
+}
+.about .info .aboutus
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 0 0 0 117px;    
+}
+.about .info .aboutus:hover
+{
+    text-decoration: underline;
+}
+.about .info .store
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 20px 0 0 95px;
+}
+.about .info .store:hover
+{
+    text-decoration: underline;
+}
+.about .info .faq
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: dimgrey; 
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 40px 0 0 147px;
+}
+.about .info .faq:hover
+{
+    text-decoration: underline;
+}
+.about .info .blogs
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 60px 0 0 147px;
+}
+.about .info .blogs:hover
+{
+    text-decoration: underline;
+}
+.about .info .guide
+{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: dimgrey;
+    position: absolute; 
+    display: flex;
+    text-decoration: none;
+    margin: 80px 0 0 115px;
+}
+.about .info .guide:hover
+{
+    text-decoration: underline;
+}
+/* PHONE NUMBER INFO */
+.contact
+{
+    position: absolute;
+    margin: 1px 0 0 1120px;
+    width: 230px;
+    height: 350px;
+    position: absolute;
+    border-radius: 20%;
+    box-shadow:  0px 0px 40px dimgray inset;
+}
+.contact:hover
+{
+    box-shadow:  0px 0px 40px white inset;
+}
+.contact .contactus
+{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 45px 0 0 35px;
+    font-weight: bolder;
+    width: 165px;
+    position: absolute;
+    letter-spacing: 0.2pc;
+    border-bottom: 2px solid grey;
+    border-radius: 10%;
+    box-shadow:  0px 0px 40px white inset;
+}
+.contact .icons
+{
+    margin: 115px 0 0 0;
+}
+.contact .icons .phone
+{
+    margin: 30px 0 0 20px;
+    position: absolute;
+    text-decoration: none;
+    color: dimgrey;
+    font-size: 17px;
+    font-weight: bolder;
+}
+.contact .icons .phone:hover
+{
+    text-decoration: underline;
+}
+.contact .icons .google
+{
+    margin: 52px 0 0 50px;
+    font-size: 50px;
+    position: absolute;
+    color: dimgrey;
+    text-decoration: none;
+}
+.contact .icons .google:hover
+{
+    color: #EA4335;
+}
+.contact .icons .twitter
+{
+    font-size: 50px;
+    text-decoration: none;
+    color: dimgrey;
+    position: absolute;
+    margin: 50px 0 0 140px;
+}
+.contact .icons .twitter:hover
+{
+    color: #00acee;
+}
+.fhr
+{
+    margin: 380px 0 0 355px;
+    /* border: 2px solid red; */
+    position: absolute;
+    width: 600px;
+    height: 1px;    
+}
+.cicon
+{
+    position: absolute;
+    margin: 395px 0 0 550px;
+    color: gray;
+    font-weight: bolder;
+    font-size: small;
+}
+.cicon label
+{
+    position: absolute;
+    margin: -4px 0 0 5px;
+    color: gray;
+    font-weight: bolder;
+    width: 45px;
+    font-size: large;
+}
+.cicon a
+{
+    position: absolute;
+    margin: -1px 0 0 55px;
+    color: grey;
+    width: 100px;
+    text-decoration: none;
+    font-size: 15px;
+}
+.cicon a:hover
+{
+    text-decoration: underline;
+}
+.cicon .rights
+{
+    position: absolute;
+    margin: 35px 0 0 -5px;
+    color: grey;
+    width: 155px;
+    font-size: large;
+}
+
+@media screen and (max-width: 800px)
+{
+    
+}
